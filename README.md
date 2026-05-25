@@ -63,7 +63,7 @@ peerly/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/peerly.git
+git clone https://github.com/shravanimane05/Peerly-Student-Academic-Collaboration-Platform.git
 cd peerly
 ```
 
